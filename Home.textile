@@ -1,6 +1,6 @@
 **Welcome to the FBCanalysis wiki!**
 
-A detailed manual can be found and downloaded here: FBCanalysis/FBCanalysis_0.0.0.9000.pdf
+A detailed manual can be found and downloaded here: "Reference manual":https://github.com/MrMaximumMax/FBCanalysis/blob/86174fc0b1e06eb7f6e5d2bfbf86f82ab77b7817/FBCanalysis_0.0.0.9000.pdf
 
 _The following manual gives an overview of the included applicable functions within the FBCanalysis package._
 
