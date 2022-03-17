@@ -1,6 +1,6 @@
 **Welcome to the FBCanalysis wiki!**
 
-A detailed manual can be found here: 
+A detailed manual can be found and downloaded here: FBCanalysis/FBCanalysis_0.0.0.9000.pdf
 
 _The following manual gives an overview of the included applicable functions within the FBCanalysis package._
 
